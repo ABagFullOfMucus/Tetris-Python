@@ -97,7 +97,7 @@ If you are someone else looking at this code:
 - I do **not** claim ownership of the original code — I only followed the tutorial to practice programming.
 - Before reusing, modifying, redistributing, or using this code commercially, please contact the **original author** for their permission and licensing terms.
 
-See the [LICENSE](LICENSE) file for full terms.
+See the [NOTICE](NOTICE) file for full terms.
 
 ---
 
